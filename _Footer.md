@@ -1,0 +1,1 @@
+Copyright (c) 2020 ExtentReports - Licensed under Apache-2.0
