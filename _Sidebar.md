@@ -3,7 +3,6 @@
 * Release Notes
 * [What's new in version 5](https://github.com/extent-framework/extentreports-java/wiki/What's-New)
 * [Breaking Changes](https://github.com/extent-framework/extentreports-java/wiki/Breaking-Changes)
-
 * [Installation](https://github.com/extent-framework/extentreports-java/wiki/Installation)
 * [Usage Guide](https://github.com/extent-framework/extentreports-java/wiki/Usage-Guide)
   * [MarkupHelper](https://github.com/extent-framework/extentreports-java/wiki/MarkupHelper)
