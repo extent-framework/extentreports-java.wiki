@@ -1,4 +1,4 @@
-
+Below are the breaking changes from `v4.1.x`:
 
 * `ExtentReports::getStartedReporters` removed
 * `ExtentReports::detachReporter` removed
