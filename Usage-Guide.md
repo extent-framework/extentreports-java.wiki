@@ -115,12 +115,18 @@ Use removeTest to remove a test which was created using createTest or createNode
 ```java
 ExtentTest test = extent.createTest("Test").fail("reason");
 extent.removeTest(test);
+
+// or remove using test name
+extent.removeTest("Test");
 ```
 
 ```java
 ExtentTest test = extent.createTest("Test");
 ExtentTest node = test.createNode("Node").fail("reason");
 extent.removeTest(node);
+
+// or remove using test name
+extent.removeTest("node");
 ```
 
 ## Logging
