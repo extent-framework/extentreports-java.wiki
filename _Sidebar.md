@@ -8,4 +8,5 @@
   * [Reporters](https://github.com/extent-framework/extentreports-java/wiki/Reporters)
   * [MarkupHelper](https://github.com/extent-framework/extentreports-java/wiki/MarkupHelper)
   * [Configuration](https://github.com/extent-framework/extentreports-java/wiki/Configuration)
+* [Plugins](https://github.com/extent-framework/extentreports-java/wiki/Plugins)
 * [License](https://github.com/extent-framework/extentreports-java/wiki/License)
