@@ -1,4 +1,4 @@
-### Table
+## Table
 
 Tables can be created from `String[][]` or a custom object (as shown below).
 
@@ -26,7 +26,7 @@ extent.createTest("Log")
   .fail(MarkupHelper.toTable(new MyCustomLog(), "table-sm"));
 ```
 
-### CodeBlock
+## CodeBlock
 
 CodeBlocks are helpful if you intend to display pre-formatted code.
 
@@ -52,7 +52,31 @@ String json = "{'foo' : 'bar', 'foos' : ['b','a','r'], 'bar' : {'foo':'bar', 'ba
 test.pass(MarkupHelper.createCodeBlock(json, CodeLanguage.JSON));
 ```
 
-### List
+![](http://extentreports.com/docs/v5/wiki/spark/json-codeblock.png)
+
+## Multiple CodeBlocks
+
+It is possible to include upto 4 code-blocks horizontally. Considering an example of a REST API test where you have a request/response, they can both be logged in a single line. 
+
+```
+String code = "<root>" + 
+"\n  <Person>" + 
+"\n    <Name>Joe Doe</Name>" + 
+"\n    <StartDate>2007-01-01</StartDate>" + 
+"\n    <EndDate>2009-01-01</EndDate>" + 
+"\n    <Location>London</Location>" + 
+"\n  </Person>" + 
+"\n</root>";
+
+Markup m = MarkupHelper.createCodeBlock(code, code);
+
+// or:
+Markup m = MarkupHelper.createCodeBlocks(new String[] { code, code });
+```
+
+![](http://extentreports.com/docs/v5/wiki/spark/multiple-codeblocks.png)
+
+## List
 Use `MarkupHelper::createOrderedList` or `MarkupHelper::createUnorderedList` to display information as ordered or unordered list.
 
 ##### Ordered
@@ -73,7 +97,7 @@ Map<Object, Object> items = new HashMap<Object, Object>()
 extent.createTest("Test").info(MarkupHelper.createUnorderedList(items).getMarkup());
 ```
 
-### Label
+## Label
 
 A small labeling component.
 
