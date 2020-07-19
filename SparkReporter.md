@@ -16,3 +16,36 @@ To navigate to the test using the anchor, simply add the uri component at the en
 ```
 http://server/index.html#test-id=2
 ```
+
+### Shortcuts
+
+#### Navigation
+
+```
+t - test
+c - tag
+d - dashboard
+x - exception/bug
+```
+
+#### Filters
+```
+p - show passed tests
+f - show failed tests
+s - show skipped tests
+w - show warning tests
+esc - clear filters
+```
+
+#### Scroll
+
+```
+down-arrow - scroll down
+up-arrow - scroll up
+```
+
+#### Misc
+
+```
+l - switch theme
+```
