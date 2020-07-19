@@ -6,6 +6,7 @@
 * [Installation](https://github.com/extent-framework/extentreports-java/wiki/Installation)
 * [Usage Guide](https://github.com/extent-framework/extentreports-java/wiki/Usage-Guide)
   * [Reporters](https://github.com/extent-framework/extentreports-java/wiki/Reporters)
+    * [Spark](https://github.com/extent-framework/extentreports-java/wiki/SparkReporter)
   * [MarkupHelper](https://github.com/extent-framework/extentreports-java/wiki/MarkupHelper)
   * [Configuration](https://github.com/extent-framework/extentreports-java/wiki/Configuration)
 * [Plugins](https://github.com/extent-framework/extentreports-java/wiki/Plugins)
