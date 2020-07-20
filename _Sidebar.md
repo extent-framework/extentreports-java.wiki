@@ -1,6 +1,5 @@
 ##### ExtentReports Docs
 
-* [Release Notes](https://github.com/extent-framework/extentreports-java/wiki/Release-Notes)
 * [What's new in version 5](https://github.com/extent-framework/extentreports-java/wiki/What's-New)
 * [Breaking Changes](https://github.com/extent-framework/extentreports-java/wiki/Breaking-Changes)
 * [Installation](https://github.com/extent-framework/extentreports-java/wiki/Installation)
