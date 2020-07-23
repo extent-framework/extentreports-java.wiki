@@ -9,8 +9,8 @@ ExtentKlovReporter is no longer part of the standard library. If you are using K
 
 ```
 <groupId>com.aventstack</groupId>
-<artifactId>klovreporter</artifactId>
-<version>${klovreporter.version}</version>
+<artifactId>klov-reporter</artifactId>
+<version>${klov-reporter.version}</version>
 ```
 
 **Note: Version 5 does not support Klov versions 0.1.x, 0.2.x**
