@@ -10,6 +10,6 @@ All file-based reporters are available with the standard library. KlovReporter i
 
 ```
 <groupId>com.aventstack</groupId>
-<artifactId>klovreporter</artifactId>
-<version>5.0.0-SNAPSHOT</version>
+<artifactId>klov-reporter</artifactId>
+<version>5.0.0</version>
 ```
