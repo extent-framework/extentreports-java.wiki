@@ -54,4 +54,4 @@ public class Main {
 }
 ```
 
-![](http://extentreports.com/docs/v5/wiki/spark/spark.example.png)
+![](http://extentreports.com/docs/v5/wiki/spark/spark.example1.png)
