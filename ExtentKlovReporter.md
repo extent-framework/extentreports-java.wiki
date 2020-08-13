@@ -1,5 +1,3 @@
-## KlovReporter
-
 KlovReporter is the client for Klov server, and supports both versions of Klov below:
 
 * Community:  [klov.herokuapp.com](http://klov.herokuapp.com)
