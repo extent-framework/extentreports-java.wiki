@@ -26,7 +26,7 @@ ExtentReports extent = new ExtentReports();
 extent.attachReporter(klov);
 ```
 
-All details above can be setup from a `klov.properties` file:
+All details above can also be setup from a `klov.properties` file:
 
 ```
 project.name=YourProjectName
@@ -40,5 +40,5 @@ klov.port=port
 and consumed using:
 
 ```java
-klov.loadInitializationParams("klov.properties");
+klov.loadInitializationParams("path-to-klov.properties");
 ```
