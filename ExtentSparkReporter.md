@@ -44,15 +44,12 @@ spark.loadJSONConfig(CONF);
 ```
 
 ## Anchors
-An anchor will be generated for each test by default. It will appear at the right-side when you open any test, like so:
 
-```
-#test-id=2
-```
+Test anchors can be used to quickly navigate to any given test from a uri component. An anchor will be generated for each test by default and will appear to the right of the test's timestamp.
 
-![](http://extentreports.com/docs/v5/wiki/spark/anchor.png)
+![](http://extentreports.com/docs/v5/wiki/spark/anchor1.png)
 
-To navigate to the test using the anchor, simply add the uri component at the end of the report URL;
+To navigate to the test using the anchor, simply add the uri component at the end of the report path:
 
 ```
 http://path/to/index.html#test-id=2
