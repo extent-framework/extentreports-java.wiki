@@ -1,6 +1,4 @@
-If you are upgrading from version 4, the upgrade path is quite straight-forward. The `ExtentHtmlReporter` and `ExtentLoggerReporter` outputs have been removed and replaced by `ExtentSparkReporter` (since 4.1.5).  To keep the API usage inline with the major Java test-frameworks (JUnit and TestNG), a few changes to the `Status` enumeration have also been implemented.  
-
-The complete list of changes are below:
+If you are upgrading from version 4, the upgrade path is quite straight-forward. This document details all the breaking changes on a version 4.0 to 5.0 upgrade path. If you encounter any change other than the ones listed here, please [file an issue here](https://github.com/extent-framework/extentreports-java/issues).
 
 ### ExtentHtmlReporter, ExtentLoggerReporter
 The `ExtentHtmlReporter` and `ExtentLoggerReporter` were deprecated in series `4.1.x` and have been removed in version 5. The replacement is `ExtentSparkReporter`, which is comprehensive, ports all features along with a host of new ones.
