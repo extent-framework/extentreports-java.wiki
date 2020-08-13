@@ -6,7 +6,6 @@
 * [Usage Guide](https://github.com/extent-framework/extentreports-java/wiki/Usage-Guide)
   * [Reporters](https://github.com/extent-framework/extentreports-java/wiki/Reporters)
     * [Spark](https://github.com/extent-framework/extentreports-java/wiki/ExtentSparkReporter)
-      * [Configuration](https://github.com/extent-framework/extentreports-java/wiki/ExtentSparkReporter-Configuration)
     * [Klov](https://github.com/extent-framework/extentreports-java/wiki/ExtentKlovReporter)
   * [Markup System](https://github.com/extent-framework/extentreports-java/wiki/Markup-System)
   * [What's new in version 5](https://github.com/extent-framework/extentreports-java/wiki/What's-New)
