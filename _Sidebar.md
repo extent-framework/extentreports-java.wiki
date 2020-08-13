@@ -1,8 +1,10 @@
 ##### ExtentReports Docs
 
 * [What's new in version 5](https://github.com/extent-framework/extentreports-java/wiki/What's-New)
-* [Breaking Changes](https://github.com/extent-framework/extentreports-java/wiki/Breaking-Changes)
-* [Installation](https://github.com/extent-framework/extentreports-java/wiki/Installation)
+* [Getting Started](https://github.com/extent-framework/extentreports-java/wiki/Getting-Started)
+  * [Installation](https://github.com/extent-framework/extentreports-java/wiki/Installation)
+  * [Upgrading](https://github.com/extent-framework/extentreports-java/wiki/Upgrading)
+    * [Breaking Changes](https://github.com/extent-framework/extentreports-java/wiki/Breaking-Changes)
 * [Usage Guide](https://github.com/extent-framework/extentreports-java/wiki/Usage-Guide)
   * [Reporters](https://github.com/extent-framework/extentreports-java/wiki/Reporters)
     * [Spark](https://github.com/extent-framework/extentreports-java/wiki/SparkReporter)
