@@ -43,7 +43,7 @@ public class Main {
                 .pass("This test 'Authors' was assigned by a special kind of author tag.");
 
         extent.createTest("Devices")
-                .assignAuthor("TheDevice")
+                .assignDevice("TheDevice")
                 .pass("This test 'Devices' was assigned by a special kind of devices tag.");
 
         extent.createTest("Exception! <i class='fa fa-frown-o'></i>")
