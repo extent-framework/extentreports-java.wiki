@@ -1,6 +1,5 @@
 ##### ExtentReports Docs
 
-* [What's new in version 5](https://github.com/extent-framework/extentreports-java/wiki/What's-New)
 * [Installation](https://github.com/extent-framework/extentreports-java/wiki/Installation)
 * [Upgrading](https://github.com/extent-framework/extentreports-java/wiki/Upgrading)
   * [Breaking Changes](https://github.com/extent-framework/extentreports-java/wiki/Breaking-Changes)
@@ -10,5 +9,6 @@
     * [Klov](https://github.com/extent-framework/extentreports-java/wiki/KlovReporter)
   * [MarkupHelper](https://github.com/extent-framework/extentreports-java/wiki/MarkupHelper)
   * [Configuration](https://github.com/extent-framework/extentreports-java/wiki/Configuration)
+  * [What's new in version 5](https://github.com/extent-framework/extentreports-java/wiki/What's-New)
 * [Plugins](https://github.com/extent-framework/extentreports-java/wiki/Plugins)
 * [License](https://github.com/extent-framework/extentreports-java/wiki/License)
