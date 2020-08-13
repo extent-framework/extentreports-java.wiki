@@ -11,7 +11,6 @@ public class Main {
     private static final String CODE2 = "{\n    \"protocol\": \"HTTPS\",\n    \"timelineEnabled\": false\n}";
 
     public static void main(String[] args) throws ClassNotFoundException {
-
         ExtentReports extent = new ExtentReports();
         ExtentSparkReporter spark = new ExtentSparkReporter("target/Spark/Spark.html");
         extent.attachReporter(spark);
@@ -54,3 +53,5 @@ public class Main {
     }
 }
 ```
+
+![](http://extentreports.com/docs/v5/wiki/spark/spark.example.png)
