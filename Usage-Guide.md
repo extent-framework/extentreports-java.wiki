@@ -6,7 +6,7 @@ All methods on ExtentReports are multi-thread safe. The recommended usage is to 
 ExtentReports extent = new ExtentReports();
 ```
 
-For the sake of brevity, wherever `extent` is mentioned, it would indicate an instance of `ExtentReports`. 
+For brevity, wherever `extent` is mentioned, it would indicate an instance of `ExtentReports`. 
 
 Below is how a test would be created with 1 passing log.
 
