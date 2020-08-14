@@ -9,6 +9,5 @@
     * [Klov](https://github.com/extent-framework/extentreports-java/wiki/ExtentKlovReporter)
   * [Markup System](https://github.com/extent-framework/extentreports-java/wiki/Markup-System)
   * [A Complete Example](https://github.com/extent-framework/extentreports-java/wiki/A-Complete-Example)
-  * [What's new in version 5](https://github.com/extent-framework/extentreports-java/wiki/What's-New)
 * [Plugins](https://github.com/extent-framework/extentreports-java/wiki/Plugins)
 * [License](https://github.com/extent-framework/extentreports-java/wiki/License)
